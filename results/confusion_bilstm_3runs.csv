@@ -1,0 +1,6 @@
+,pred anger,pred joy,pred sadness,pred love,pred fear
+true anger,484,78,80,4,2
+true joy,47,419,68,35,4
+true sadness,80,75,361,36,9
+true love,23,91,51,369,0
+true fear,22,9,31,0,472

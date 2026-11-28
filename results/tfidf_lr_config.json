@@ -1,0 +1,41 @@
+{
+  "word 1-gram": {
+    "C": 10.0,
+    "analyzer": "word",
+    "token_pattern": "\\S+",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "sublinear_tf": true,
+    "max_iter": 3000,
+    "val_accuracy": 0.708421052631579
+  },
+  "word 1-2-gram": {
+    "C": 30.0,
+    "analyzer": "word",
+    "token_pattern": "\\S+",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "max_iter": 3000,
+    "val_accuracy": 0.7073684210526315
+  },
+  "char_wb 2-5": {
+    "C": 3.0,
+    "analyzer": "char_wb",
+    "ngram_range": [
+      2,
+      5
+    ],
+    "sublinear_tf": true,
+    "max_iter": 3000,
+    "val_accuracy": 0.76
+  },
+  "final_settings": [
+    "word 1-gram",
+    "char_wb 2-5"
+  ]
+}

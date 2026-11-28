@@ -1,0 +1,4 @@
+tag,seed,lstm_units,best_epoch,best_val_acc,val_loss_at_best,final_train_acc,train_seconds,gpu,ckpt
+baseline,42,512,19,0.730526328086853,1.5269429683685303,0.9993229508399963,76.6,Tesla T4,/content/drive/MyDrive/dl_project/models/baseline_seed42.keras
+baseline,43,512,19,0.7284210324287415,1.6162580251693726,0.9993229508399963,71.2,Tesla T4,/content/drive/MyDrive/dl_project/models/baseline_seed43.keras
+baseline,44,512,12,0.7284210324287415,1.363020896911621,0.9993229508399963,65.8,Tesla T4,/content/drive/MyDrive/dl_project/models/baseline_seed44.keras

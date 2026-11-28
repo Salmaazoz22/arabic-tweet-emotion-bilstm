@@ -1,0 +1,12 @@
+{
+  "gpu": "Tesla T4",
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "lstm_units": 512,
+  "seconds_per_run": [
+    76.6,
+    71.2,
+    65.8
+  ],
+  "mean_minutes_per_run": 1.2
+}

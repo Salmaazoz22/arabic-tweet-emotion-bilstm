@@ -1,0 +1,5 @@
+unseen_group,tweets,bilstm_accuracy,tfidf_char_accuracy
+0% unseen,113,0.776,0.796
+1–25%,343,0.776,0.743
+26–50%,409,0.72,0.711
+over 50%,85,0.627,0.694

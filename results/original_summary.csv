@@ -1,0 +1,4 @@
+tag,seed,best_epoch,best_val_acc,val_loss_at_best,final_train_acc,train_seconds,gpu,ckpt
+original,42,12,0.7715789675712585,0.8392348289489746,0.9108553528785706,713.5,Tesla T4,/content/drive/MyDrive/dl_project/models/original_seed42.keras
+original,43,9,0.7505263090133667,0.7956423759460449,0.9133378267288208,672.5,Tesla T4,/content/drive/MyDrive/dl_project/models/original_seed43.keras
+original,44,10,0.7484210729598999,0.822248637676239,0.9192056059837341,682.9,Tesla T4,/content/drive/MyDrive/dl_project/models/original_seed44.keras

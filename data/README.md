@@ -18,16 +18,16 @@
 
 | Emotion | Total | Train | Validation | Test |
 |---|---|---|---|---|
-| anger | 1,440 | 1,008 | 216 | 216 |
-| joy | 1,276 | 893 | 191 | 192 |
-| sadness | 1,248 | 874 | 187 | 187 |
-| love | 1,190 | 833 | 179 | 178 |
-| fear | 1,186 | 830 | 178 | 178 |
-| **Total** | **6,340** | **4,438** | **951** | **951** |
+| anger | 1,444 | 1,008 | 216 | 216 |
+| joy | 1,281 | 893 | 191 | 192 |
+| sadness | 1,256 | 874 | 187 | 187 |
+| love | 1,220 | 833 | 179 | 178 |
+| fear | 1,207 | 830 | 178 | 178 |
+| **Total** | **6,331** | **4,431** | **950** | **950** |
 
 
 ## Rules for the team
 - Tweet text in the split files is the **original** text. Text preprocessing (Salma) happens after the split.
 - Fit anything learned from data (tokenizer vocabulary, etc.) on `train.csv` only.
 - `test.csv` is used once at the end; tuning uses `validation.csv`.
-- Load with `pd.read_csv("data/processed/train.csv")` (UTF-8, no BOM).
+- Load with `pd.read_csv("data/train.csv")` (UTF-8, no BOM).

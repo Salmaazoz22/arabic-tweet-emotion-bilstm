@@ -1,4 +1,0 @@
-split,words,words_mapped_to_oov,oov_share,mean_len_before,mean_len_after,truncated_after
-train,50374,504,0.01,11.25,11.37,0
-validation,10538,3120,0.2961,7.81,11.09,0
-test,10720,3165,0.2952,7.95,11.28,0

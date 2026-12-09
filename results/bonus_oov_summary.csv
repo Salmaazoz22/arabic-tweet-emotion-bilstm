@@ -1,0 +1,4 @@
+tag,seed,best_epoch,best_val_acc,val_loss_at_best,final_train_acc,train_seconds,gpu,ckpt
+bonus_oov,42,16,0.7599999904632568,0.867664098739624,0.9164974093437195,660.7,Tesla T4,/content/drive/MyDrive/dl_project/models/oov_seed42.keras
+bonus_oov,43,5,0.7494736909866333,0.6805063486099243,0.9160460233688354,637.4,Tesla T4,/content/drive/MyDrive/dl_project/models/oov_seed43.keras
+bonus_oov,44,10,0.7515789270401001,0.7454643845558167,0.9149176478385925,667.5,Tesla T4,/content/drive/MyDrive/dl_project/models/oov_seed44.keras

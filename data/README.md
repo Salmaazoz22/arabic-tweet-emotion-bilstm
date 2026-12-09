@@ -14,15 +14,15 @@
 | Remove texts with conflicting labels (5 texts, all copies) | 6,397 | 10 |
 | Remove exact duplicates (10 texts, keep lowest ID) | 6,387 | 10 |
 | Remove tweets with no text after normalization (":(" and one emoji) | 6,385 | 2 |
-| Remove near-duplicates after normalization (keep lowest ID) | **6,340** | 45 |
+| Remove near-duplicates after normalization (keep lowest ID) | **6,331** | 54 |
 
 | Emotion | Total | Train | Validation | Test |
 |---|---|---|---|---|
-| anger | 1,444 | 1,008 | 216 | 216 |
-| joy | 1,281 | 893 | 191 | 192 |
-| sadness | 1,256 | 874 | 187 | 187 |
-| love | 1,220 | 833 | 179 | 178 |
-| fear | 1,207 | 830 | 178 | 178 |
+| anger | 1,439 | 1,007 | 216 | 216 |
+| joy | 1,275 | 892 | 192 | 191 |
+| sadness | 1,247 | 873 | 187 | 187 |
+| love | 1,188 | 832 | 178 | 178 |
+| fear | 1,182 | 827 | 177 | 178 |
 | **Total** | **6,331** | **4,431** | **950** | **950** |
 
 

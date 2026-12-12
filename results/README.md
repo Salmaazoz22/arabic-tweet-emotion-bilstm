@@ -9,9 +9,10 @@ Every file here is written by one notebook. The prefix of the file name tells yo
 | 04 Embeddings | Kordy | `embedding_*`, `nearest_words.csv` |
 | 05 Model training | Yassin | `original_*` |
 | 06 Baseline and validation | Mahmoud | `baseline_*`, `tfidf_lr_*`, `validation_summary.csv`, `yassin_models_validation_check.csv` |
-| 07 Final test and analysis | Mahmoud | `final_results_table.*`, `test_*`, `per_class_*`, `confusion_*`, `most_confused_pairs.csv`, `misclassified_tweets.csv`, `accuracy_by_unseen_words.csv`, folder `dry_run/` |
+| 07 Final test and analysis | Mahmoud | `final_results_table.*`, `test_*`, `per_class_*`, `confusion_*`, `most_confused_pairs.csv`, `misclassified_tweets.csv`, `accuracy_by_unseen_words.csv`, `bonus_test_*`, folder `dry_run/` |
 | 08 Bonus: late fusion | Salma | `bonus_fusion_*` |
 | 09 Bonus: paper's dataset | Salma | folder `bonus_paper_dataset/` |
+| 10 Demo | Malak | `demo_examples.csv` |
 
 ## 02 Data split (Rawan)
 | File | What it holds |
@@ -60,6 +61,9 @@ Every file here is written by one notebook. The prefix of the file name tells yo
 | `most_confused_pairs.csv` | Emotions mixed up most often |
 | `misclassified_tweets.csv` | Test tweets the BiLSTM got wrong |
 | `accuracy_by_unseen_words.csv` | Test accuracy by share of words never seen in training |
+| `test_predictions_modified.csv` | The bonus model's prediction for every test tweet (made once, then reused) |
+| `bonus_test_with_without.csv` / `.md` | Bonus: original vs. modified model on the test set |
+| `bonus_test_per_class_f1.csv` | Bonus: F1 per emotion on the test set, original vs. modified |
 | `dry_run/` | Same analysis on validation, run before the one-time test (notebook 08 reads it) |
 
 ## 08 Bonus: late fusion (Salma), validation set
@@ -77,3 +81,8 @@ Indonesian Twitter Emotion Dataset (4,401 tweets), 10-fold cross-validation like
 | `bonus_paper_dataset_summary.csv` | Paper vs. our BiLSTM vs. fusion, mean ± std over 10 folds |
 | `bonus_paper_dataset_folds.csv` | Scores of every fold |
 | `bonus_paper_dataset_history_fold1…10.csv` | Accuracy and loss for every epoch, one file per fold |
+
+## 10 Demo (Malak)
+| File | What it holds |
+|---|---|
+| `demo_examples.csv` | The example tweets of the demo app: one per emotion and one with a negation, all from the validation set |

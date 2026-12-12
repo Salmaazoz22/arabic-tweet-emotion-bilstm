@@ -1,0 +1,11 @@
+# Versions used on Google Colab (Python 3.13). Colab already has most of these.
+tensorflow==2.21.0
+keras>=3.13,<4        # models trained with 3.13.2; 3.15.1 also loads them
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib
+nltk==3.9.1
+emoji==2.16.0
+gensim==4.4.0         # notebooks 04 and 09
+gradio>=5             # notebook 10 (demo app)

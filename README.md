@@ -42,19 +42,23 @@ The trained models (`.keras`) are not in the repository: they are too large for 
 
 All notebooks were run on **Google Colab**. Notebooks 05, 06 and 09 train neural networks and need a GPU (Runtime → Change runtime type → T4 GPU); the others run on a CPU.
 
-**1. Put the repository and a models folder on Google Drive.** In a new Colab notebook, run once:
+**1. Put the repository and our trained models on Google Drive.** In a new Colab notebook, run once:
 
 ```python
 from google.colab import drive
 drive.mount("/content/drive")
-!mkdir -p /content/drive/MyDrive/dl_project/models
+!mkdir -p /content/drive/MyDrive/dl_project
 %cd /content/drive/MyDrive/dl_project
 !git clone https://github.com/Salmaazoz22/arabic-tweet-emotion-bilstm.git
+# our trained models (.keras files)
+!gdown --folder https://drive.google.com/drive/folders/1IG_s9IZu9yWJe71D7ev_3WtYdlNHVDGs -O /content/drive/MyDrive/dl_project/models
 ```
 
 This gives the two folders the notebooks look for:
 - `MyDrive/dl_project/arabic-tweet-emotion-bilstm` – the repository
-- `MyDrive/dl_project/models` – the trained models
+- `MyDrive/dl_project/models` – our trained models: the 3 BiLSTM runs (`original_seed42/43/44.keras`) and 2 short runs from the live-change cell of notebook 05 (`live_*.keras`). They can also be downloaded by hand from https://drive.google.com/drive/folders/1IG_s9IZu9yWJe71D7ev_3WtYdlNHVDGs. The baseline models are not included: notebook 06 retrains them (about a minute per run on a T4) and saves them in the same folder.
+
+Notebooks 06, 07, 08 and 10 check that these models give exactly our validation scores. Notebook 05 retrains the BiLSTM and by default saves the new models over ours; to keep ours, set `USE_DRIVE = False` in its first code cell, and the new models go to the Colab disk instead. GPU training is not fully deterministic, so retrained models give slightly different numbers.
 
 **2. Open the notebooks from Drive** (`dl_project/arabic-tweet-emotion-bilstm/notebooks`) and run each one top to bottom (Runtime → Run all). Colab already has TensorFlow, Keras, NumPy, pandas, scikit-learn, NLTK and matplotlib; the notebooks install `emoji`, `gensim` and `gradio` themselves when they are missing. On your own machine, use `pip install -r requirements.txt` instead.
 
